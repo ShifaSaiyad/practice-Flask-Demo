@@ -1,0 +1,13 @@
+git init
+git status
+git add .
+git commit -m "first Flask project commit"
+git branch -M main
+git branch
+git remote add origin https://github.com/YOUR_USERNAME/GitHub-Flask-Demo.git
+git push -u origin main
+
+#new branch
+git branch
+git branch login-feature
+git checkout login-feature -(Switched to branch 'login-feature')
