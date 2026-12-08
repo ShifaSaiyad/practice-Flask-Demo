@@ -12,3 +12,7 @@ git branch
 git branch login-feature
 git checkout login-feature -(Switched to branch 'login-feature')
 git push -u origin login-feature
+
+pull changes from github by :
+after creted this:
+git pull origin register-feature
